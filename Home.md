@@ -1,4 +1,4 @@
-#Common Questions
+# Common Questions
 Error during build
 `Invalid plugin descriptor 'plugin.xml'. The plugin ID 'com.codealike.client.intellij.plugin' should not include the word 'intellij'.`
 
