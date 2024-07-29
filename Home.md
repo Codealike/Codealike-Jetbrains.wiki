@@ -1,0 +1,7 @@
+#Common Questions
+Error during build
+`Invalid plugin descriptor 'plugin.xml'. The plugin ID 'com.codealike.client.intellij.plugin' should not include the word 'intellij'.`
+
+This can be ignored as its not applicable for old plugins.
+
+https://intellij-support.jetbrains.com/hc/en-us/community/posts/13362061756050-Plugin-ID-specified-in-plugin-xml-should-not-contain-intellij
