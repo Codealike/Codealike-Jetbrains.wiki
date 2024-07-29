@@ -5,3 +5,6 @@ Error during build
 This can be ignored as its not applicable for old plugins.
 
 https://intellij-support.jetbrains.com/hc/en-us/community/posts/13362061756050-Plugin-ID-specified-in-plugin-xml-should-not-contain-intellij
+
+## Upgrading Gradle on the project
+https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugin-migration.html#setupdependencies
