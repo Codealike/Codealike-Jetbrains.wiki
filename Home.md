@@ -8,3 +8,6 @@ https://intellij-support.jetbrains.com/hc/en-us/community/posts/13362061756050-P
 
 ## Upgrading Gradle on the project
 https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugin-migration.html#setupdependencies
+
+## New Plugin Verifier Gradle 2.0 Template 
+https://github.com/JetBrains/intellij-platform-plugin-template/tree/main
