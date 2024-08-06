@@ -11,3 +11,14 @@ https://plugins.jetbrains.com/docs/intellij/tools-intellij-platform-gradle-plugi
 
 ## New Plugin Verifier Gradle 2.0 Template 
 https://github.com/JetBrains/intellij-platform-plugin-template/tree/main
+
+
+## Get Rid of the Plugin Name Error
+```
+intellijPlatform {
+    pluginVerification {
+        freeArgs = listOf("-mute", "TemplateWordInPluginName")
+        ...
+    }
+}
+```
