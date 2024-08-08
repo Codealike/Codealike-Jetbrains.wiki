@@ -25,3 +25,6 @@ intellijPlatform {
 
 # Application Components Deprecated
 https://plugins.jetbrains.com/docs/intellij/plugin-components.html
+
+# Running Plugin Verifier
+java -jar verifier-all.jar check-plugin "./Codealike-Jetbrains-1.7.3.1.jar" "/Applications/IntelliJ IDEA CE.app/Contents" -mute TemplateWordInPluginId
