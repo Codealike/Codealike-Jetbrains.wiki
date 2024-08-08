@@ -22,3 +22,6 @@ intellijPlatform {
     }
 }
 ```
+
+# Application Components Deprecated
+https://plugins.jetbrains.com/docs/intellij/plugin-components.html
